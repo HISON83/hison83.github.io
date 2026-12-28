@@ -3,18 +3,110 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HISON CLEAR BOOK</title>
-<style>
-body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; box-sizing: border-box; font-family: system-ui, sans-serif; text-align: center; color: #16324f; background: #f3f7fb; }
-h1 { margin: 0 0 12px; font-size: clamp(2rem, 7vw, 3.5rem); }
-p { margin: 4px 0; font-size: 1.15rem; line-height: 1.6; }
-</style>
+<title>HISON CLEAR BOOK: invoicing, stock and accounting software</title>
+<meta name="description" content="Windows software for small businesses in Malaysia: quotations to invoices, stock in several units, full accounts with SST reports, and AI that can make documents.">
+<link rel="canonical" href="https://hison83.github.io/">
+<link rel="alternate" hreflang="en" href="https://hison83.github.io/">
+<link rel="alternate" hreflang="zh-Hans" href="https://hison83.github.io/zh/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HISON CLEAR BOOK: invoicing, stock and accounting software">
+<meta property="og:description" content="Windows software for small businesses in Malaysia: quotations to invoices, stock in several units, full accounts with SST reports, and AI that can make documents.">
+<meta property="og:url" content="https://hison83.github.io/">
+<meta property="og:image" content="https://hison83.github.io/assets/logo.png">
+<meta name="theme-color" content="#2b1f6e">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght%4075..100,400..800&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
-<main>
-<h1>HISON CLEAR BOOK</h1>
-<p>Invoicing, stock and accounting software by HISON SOFTWARE.</p>
-<p>Website coming soon.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><img src="assets/logo.png" alt="" width="56" height="56">HISON CLEAR BOOK</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Main"><a href="./" aria-current=page>Home</a><a href="features.html">Features</a><a href="ai.html">AI</a><a href="pricing.html">Trial and license</a><a href="faq.html">Questions</a><a class="lang" href="zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a></nav>
+</div></header>
+<main id="main">
+
+<section class="hero"><div class="wrap"><div>
+<h1>Write the quotation once. The rest of the paperwork follows.</h1>
+<p class="lead">HISON CLEAR BOOK is invoicing, stock and accounting software for Windows, made for small businesses in Malaysia. Work in English, 中文 or Bahasa Melayu.</p>
+<div class="actions"><a class="btn light" href="mailto:hisonsoftware83@gmail.com?subject=HISON%20CLEAR%20BOOK%20trial">Email us for the trial</a><a class="btn line" href="features.html">See all features</a></div>
+</div>
+<div class="book" aria-label="Example: one sale from quotation to receipt" role="group">
+<div class="sheets" aria-live="polite"><article class="bill s-qt" data-next="Transfer to sales order"><header><h2>Quotation</h2><span class="serial">QT:2612-00012</span></header>
+<p class="to">ABC Trading</p><table><thead><tr><th>Item</th><th class="n">Qty</th><th class="n price">Price</th><th class="n">RM</th></tr></thead>
+<tbody><tr><td>A4 paper</td><td class="n">10 CTN</td><td class="n price">62.00</td><td class="n">620.00</td></tr>
+<tr><td>Blue pen</td><td class="n">2 BOX</td><td class="n price">3.50</td><td class="n">7.00</td></tr></tbody>
+<tfoot><tr><td>Total</td><td></td><td class="price"></td><td class="n">627.00</td></tr></tfoot></table><p class="from">Typed once, here</p>
+<dl class="effects"><div><dt>A4 paper in stock</dt><dd>50 CTN</dd></div><div><dt>ABC Trading owes</dt><dd>RM 0.00</dd></div><div><dt>Ledger</dt><dd>No entry</dd></div></dl></article><article class="bill s-so" data-next="Transfer to delivery order"><header><h2>Sales order</h2><span class="serial">SO:2612-00009</span></header>
+<p class="to">ABC Trading</p><table><thead><tr><th>Item</th><th class="n">Qty</th><th class="n price">Price</th><th class="n">RM</th></tr></thead>
+<tbody><tr><td>A4 paper</td><td class="n">10 CTN</td><td class="n price">62.00</td><td class="n">620.00</td></tr>
+<tr><td>Blue pen</td><td class="n">2 BOX</td><td class="n price">3.50</td><td class="n">7.00</td></tr></tbody>
+<tfoot><tr><td>Total</td><td></td><td class="price"></td><td class="n">627.00</td></tr></tfoot></table><p class="from">From QT:2612-00012</p>
+<dl class="effects"><div><dt>A4 paper in stock</dt><dd>50 CTN, 10 ordered by customer</dd></div><div><dt>ABC Trading owes</dt><dd>RM 0.00</dd></div><div><dt>Ledger</dt><dd>No entry</dd></div></dl></article><article class="bill s-do" data-next="Transfer to invoice"><header><h2>Delivery order</h2><span class="serial">DO:2612-00021</span></header>
+<p class="to">ABC Trading</p><table><thead><tr><th>Item</th><th class="n">Qty</th><th class="n price">Price</th><th class="n">RM</th></tr></thead>
+<tbody><tr><td>A4 paper</td><td class="n">10 CTN</td><td class="n price">62.00</td><td class="n">620.00</td></tr>
+<tr><td>Blue pen</td><td class="n">2 BOX</td><td class="n price">3.50</td><td class="n">7.00</td></tr></tbody>
+<tfoot><tr><td>Total</td><td></td><td class="price"></td><td class="n">627.00</td></tr></tfoot></table><p class="from">From SO:2612-00009</p>
+<dl class="effects"><div><dt>A4 paper in stock</dt><dd>40 CTN</dd></div><div><dt>ABC Trading owes</dt><dd>RM 0.00</dd></div><div><dt>Ledger</dt><dd>No entry until invoiced</dd></div></dl></article><article class="bill s-iv" data-next="Receive the payment"><header><h2>Invoice</h2><span class="serial">INV:2612-00007</span></header>
+<p class="to">ABC Trading</p><table><thead><tr><th>Item</th><th class="n">Qty</th><th class="n price">Price</th><th class="n">RM</th></tr></thead>
+<tbody><tr><td>A4 paper</td><td class="n">10 CTN</td><td class="n price">62.00</td><td class="n">620.00</td></tr>
+<tr><td>Blue pen</td><td class="n">2 BOX</td><td class="n price">3.50</td><td class="n">7.00</td></tr></tbody>
+<tfoot><tr><td>Total</td><td></td><td class="price"></td><td class="n">627.00</td></tr></tfoot></table><p class="from">From DO:2612-00021</p>
+<dl class="effects"><div><dt>A4 paper in stock</dt><dd>40 CTN, not taken twice</dd></div><div><dt>ABC Trading owes</dt><dd>RM 627.00</dd></div><div><dt>Ledger</dt><dd>Receivables up, sales up</dd></div></dl></article><article class="bill s-or" data-next="Start again"><header><h2>Receipt</h2><span class="serial">OR:2612-00005</span></header>
+<p class="to">ABC Trading</p><table><thead><tr><th>Bill paid</th><th class="n">RM</th></tr></thead><tbody><tr><td>INV:2612-00007</td><td class="n">627.00</td></tr></tbody><tfoot><tr><td>Received</td><td class="n">627.00</td></tr></tfoot></table><p class="from">From INV:2612-00007</p>
+<dl class="effects"><div><dt>A4 paper in stock</dt><dd>40 CTN</dd></div><div><dt>ABC Trading owes</dt><dd>RM 0.00</dd></div><div><dt>Ledger</dt><dd>Bank up, receivables down</dd></div></dl></article></div>
+<div class="controls"><button type="button" class="btn light next"></button><ol class="tabs"><li class="s-qt"><button type="button">Quotation</button></li><li class="s-so"><button type="button">Sales order</button></li><li class="s-do"><button type="button">Delivery order</button></li><li class="s-iv"><button type="button">Invoice</button></li><li class="s-or"><button type="button">Receipt</button></li></ol></div>
+</div></div></section>
+
+<section class="sec"><div class="wrap split"><div>
+<h2>Buy by the carton, sell by the piece</h2>
+<p>Every item has its own units, each with its own prices, barcode and cost. You choose how stock is counted.</p>
+<p>Stock can sit in several places: main store, branch, van, or on consignment at a customer.</p>
+<p><a href="features.html#stock">More about stock</a></p></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Table"><table class="tbl"><caption>1 CTN = 24 PCS. You buy 2 CTN and sell 5 PCS.</caption>
+<thead><tr><th scope="col">Way of counting</th><th scope="col">What you see</th></tr></thead><tbody>
+<tr><th scope="row">Basic UOM</th><td>43 PCS. Any unit is converted for you.</td></tr>
+<tr><th scope="row">Advanced UOM</th><td>1 CTN + 19 PCS. Each unit has its own stock, and you record when a carton is opened.</td></tr></tbody></table></div>
+</div></section>
+
+<section class="sec wash"><div class="wrap split flip"><div>
+<h2>Tell the AI what to make. Check it. Done.</h2>
+<p>Send a message from Telegram, WhatsApp or the Claude app on your phone, or ask inside the program. The AI shows you the details before it saves, then gives you the PDF.</p>
+<p>In Telegram, WhatsApp and the AI assistant, the program then looks in the books itself and tells you whether the document was really saved.</p>
+<p><a href="ai.html">What the AI can do and what it needs</a></p></div>
+<ul class="chat"><li class="me"><span class="sr">You:</span> Make an invoice for ABC: 10 CTN A4 paper, then give me the PDF</li>
+<li><span class="sr">AI:</span> ABC Trading, 10 CTN A4 paper at RM 62.00, total RM 620.00. Shall I save it?</li>
+<li class="me"><span class="sr">You:</span> OK</li>
+<li><span class="sr">AI:</span> The invoice is ready.<span class="check">✔ Program check: saved (INV:2612-00008)</span></li>
+<li class="file">INV-2612-00008 - ABC Trading.pdf</li></ul>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<h2>The accounts are already done when the month ends</h2>
+<p>Invoices, purchases, receipts and payments post to the ledger as you save them. At month end you check and print.</p>
+<dl class="facts two"><div><dt>Trial balance, profit and loss, balance sheet</dt><dd>Opening and closing stock are worked out for you, so goods not sold yet do not look like a loss.</dd></div><div><dt>SST summary and detail</dt><dd>The program lists documents that need checking and says why. You file the return yourself.</dd></div><div><dt>Who owes you, and for how long</dt><dd>Unpaid invoices, aging and balances for customers and suppliers.</dd></div><div><dt>Foreign currency</dt><dd>Invoice in USD or SGD. Exchange gain or loss is posted when the money comes in.</dd></div></dl></div></section>
+
+<section class="sec wash"><div class="wrap split"><div>
+<h2>You can see who changed what</h2>
+<p>The audit log keeps every document that was created, changed, voided or deleted, with the time, the user and the PC.</p>
+<p>User groups decide what each person may open, change, void, delete and print.</p></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Table"><table class="tbl log"><thead><tr><th scope="col">Time</th><th scope="col">User</th><th scope="col">What happened</th></tr></thead><tbody>
+<tr><td>10:42:07</td><td>MEI</td><td>Changed invoice <span class="no">INV:2612-00006</span><br>Line 1 Qty: 3 → 5</td></tr>
+<tr><td>10:15:33</td><td>RAJ</td><td>Created delivery order <span class="no">DO:2612-00021</span></td></tr>
+<tr><td>09:58:12</td><td>AI:WA:Farah</td><td>Created quotation from WhatsApp <span class="no">QT:2612-00012</span></td></tr></tbody></table></div>
+</div></section>
+<section class="ask"><div class="wrap"><div><h2>Try it with your own documents</h2>
+<p>Every trial company book can make 1,000 documents, with every function open.</p></div>
+<div><a class="btn" href="mailto:hisonsoftware83@gmail.com?subject=HISON%20CLEAR%20BOOK%20trial">Email us for the trial</a><p>hisonsoftware83@gmail.com</p></div></div></section>
 </main>
+<footer class="foot"><div class="wrap"><div>
+<p>HISON CLEAR BOOK</p><p>Invoicing, stock and accounting software by HISON SOFTWARE.</p>
+<p><a href="mailto:hisonsoftware83@gmail.com">hisonsoftware83@gmail.com</a></p></div>
+<nav aria-label="Footer"><a href="./">Home</a><a href="features.html">Features</a><a href="ai.html">AI</a><a href="pricing.html">Trial and license</a><a href="faq.html">Questions</a></nav></div></footer>
+<script src="assets/site.js"></script>
 </body>
 </html>
